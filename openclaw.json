@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastTouchedVersion": "2026.3.2",
-    "lastTouchedAt": "2026-03-06T11:48:20.745Z"
+    "lastTouchedVersion": "2026.3.7",
+    "lastTouchedAt": "2026-03-08T08:14:06.942Z"
   },
   "wizard": {
     "lastRunAt": "2026-02-05T16:16:05.545Z",
@@ -182,6 +182,9 @@
         "primary": "coze/doubao-seed-1-8-251228"
       },
       "workspace": "/workspace/projects/workspace",
+      "memorySearch": {
+        "enabled": false
+      },
       "compaction": {
         "mode": "safeguard"
       },
@@ -210,6 +213,20 @@
     "restart": true,
     "ownerDisplay": "raw"
   },
+  "channels": {
+    "feishu": {
+      "allowFrom": [],
+      "appId": "",
+      "appSecret": "",
+      "connectionMode": "websocket",
+      "dmPolicy": "pairing",
+      "domain": "feishu",
+      "enabled": false,
+      "groupAllowFrom": [],
+      "groupPolicy": "open",
+      "requireMention": true
+    }
+  },
   "gateway": {
     "port": 5000,
     "mode": "local",
@@ -223,7 +240,7 @@
     },
     "auth": {
       "mode": "token",
-      "token": "7a9649c9-2510-42d9-a035-0d6d5088730c"
+      "token": "bef63d34-e5c5-45a5-a2a8-31f81760d304"
     },
     "trustedProxies": [
       "::1",
@@ -334,6 +351,9 @@
     }
   },
   "plugins": {
+    "allow": [
+      "feishu-openclaw-plugin"
+    ],
     "entries": {
       "feishu": {
         "enabled": false
@@ -356,23 +376,6 @@
         "resolvedAt": "2026-03-06T11:48:07.767Z",
         "installedAt": "2026-03-06T11:48:19.178Z"
       }
-    },
-    "allow": [
-      "feishu-openclaw-plugin"
-    ]
-  },
-  "channels": {
-    "feishu": {
-      "enabled": false,
-      "appId": "",
-      "appSecret": "",
-      "domain": "feishu",
-      "connectionMode": "websocket",
-      "requireMention": true,
-      "dmPolicy": "pairing",
-      "groupPolicy": "open",
-      "allowFrom": [],
-      "groupAllowFrom": []
     }
   }
 }
