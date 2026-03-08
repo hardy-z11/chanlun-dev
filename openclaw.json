@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.3.7",
-    "lastTouchedAt": "2026-03-08T08:14:06.942Z"
+    "lastTouchedAt": "2026-03-08T08:15:10.902Z"
   },
   "wizard": {
     "lastRunAt": "2026-02-05T16:16:05.545Z",
@@ -216,12 +216,12 @@
   "channels": {
     "feishu": {
       "allowFrom": [],
-      "appId": "",
-      "appSecret": "",
+      "appId": "cli_a927912819789cc1",
+      "appSecret": "nb4hsxcjdJTMZI7ltZqKq6Qulq5Iiuty",
       "connectionMode": "websocket",
       "dmPolicy": "pairing",
       "domain": "feishu",
-      "enabled": false,
+      "enabled": true,
       "groupAllowFrom": [],
       "groupPolicy": "open",
       "requireMention": true
